@@ -1,2 +1,2 @@
-# Student-Academic-performance-predictions-1
+# Student-Academic-performance-predictions
 Predicting student final grades using Python and Scikit-Learn.
